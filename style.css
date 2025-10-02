@@ -1,0 +1,354 @@
+@import url('https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap');
+:root{
+    --bg:#fafafa;
+    --main:#F9C06A;
+    --p:#1E1E1E;
+    --white:#fff;
+    --heading-color:#603809;
+    --trans:all .3s ease;
+    
+}
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+font-family: 'Quicksand', sans-serif;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    background-color: var(--bg);
+    color: var(--white);
+}
+::-webkit-scrollbar{
+
+    background-color: #0e0e0eec;
+}
+::-webkit-scrollbar-thumb{
+    height: 20px;
+    width: 1px;
+    border-radius: 20px;
+    background-color: var(--heading-color);
+}
+h1,h2,h3,h4,h5,nav ul li a {
+font-family: 'Telma', cursive;
+      color: var(--white);
+}
+p{
+    color: var(--p);
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color:var(--main);
+}
+h2,h3,h4{
+    color: var(--heading-color);
+}
+.logo h2 {
+    color: var(--white);
+}
+nav ul li a {
+    text-transform: capitalize;
+}
+header{
+    z-index: 100000000;
+    position:fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    transition: var(--trans);
+    
+
+    background-color: transparent;
+    color: var(--main);
+}
+header.active{
+    background-color:rgba(0, 0, 0, .8);
+    color: var(--bg);
+}
+nav ul li a {
+    position: relative;
+}
+nav ul li a::before{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0%;
+    height: 2px;
+    background-color: var(--main);
+    transition: var(--trans);
+}
+nav ul li a:hover::before{
+    width: 80%;
+}
+@media (max-width:760px){
+    header{
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+    nav{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+    nav ul {
+        background-color: rgba(0, 0, 0, .8);
+        flex-direction: column;
+        transform: translateX(5000px);
+        transition: all .8s ease-in;
+    }
+    nav ul.active{
+        transform: translateX(0);
+    }
+    
+}
+.btn{
+    color: var(--white);
+    background-color: transparent;
+    transition: var(--trans);
+    font-size: 16px;
+    font-weight: 500;
+}
+.btn-1{
+    border-radius: 20px;
+    background-color: var(--main);
+    color: var(--p);
+    position: relative;
+    z-index: 1;
+}
+.btn:hover{
+    background-color: var(--main);
+    color: var(--p);
+    border-radius: 10px;
+}
+.btn-1:hover{
+    color: var(--main);
+    background-color: var(--p);
+    transition: var(--trans);
+}
+
+
+    
+#home{
+    height: 101vh;
+    margin-top: -10px;
+    position: relative;
+    padding-top: 250px;
+    z-index: 1;
+    background: url(./img/coffee_image.svg) center center/cover no-repeat;
+}
+#home::before{
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background-color: #01010121;
+    left: 0;
+    top: 0;
+    z-index: -1;
+}
+h1{
+    font-size: 70px;
+}
+
+
+
+#home .container{
+    z-index: 12;
+}
+#home p{
+    color:var(--white);
+}
+#small .content{
+    margin-top: 70px;
+}
+.img-small{
+    margin-top:-250px ;
+    margin-right: 0;
+}
+img.me-1{
+    transform: rotateY(180deg) translateX(-300%);
+    
+}
+#customer img.me-1{
+    transform: rotateY(180deg) translateX(-150%);
+    
+}
+.box {
+    transition: var(--trans);
+    width: auto;
+    margin-top: 30px;
+}
+.box:hover{
+     background-color: #f9c06a25;
+    transform: translateY(-10px);
+    box-shadow: 0 0 18px rgba(0, 0, 0, .1);
+}
+#menu .box img {
+    width: 100%;
+    scale:.9;
+    transition: var(--trans);
+}
+#menu .box img:hover{
+    scale: 1;
+}
+#about {
+    margin-top: -120px;
+}
+
+#amazing,#script{
+    background: url(./img/Rectangle\ 14.svg) no-repeat center center/cover;
+    height: 70vh;
+    position: relative;
+    z-index: 1;
+    padding-left: 100px;
+    width: auto;
+    margin-top: 100px;
+    /* margin-bottom: -300px; */
+    background-color: #1E1E1E;
+}
+#amazing .row,#amazing .content{
+    margin-top: 200px;
+}
+input{
+    z-index: 10000;
+    outline: none;
+    border: none;
+    font-size: 20px;
+    padding: 5px 10px;
+}
+
+#amazing::before,#script::before , footer::before{
+    content: "";
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    z-index: -1;
+    left: 0;
+    background-color: #01010158;
+}
+#amazing h2 {
+    color: #F9C06A;
+}
+#amazing .btn-1{
+    z-index: 500;
+}
+.bean{
+    transform: translate(155px,-700px);
+}
+.cup{
+    transform: translate(200px,-150px);
+}
+
+#customer .box img{
+    height:50%;
+    width: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 1px solid var(--p);
+}
+#customer .box p {
+    font-size: 15px;
+    margin: 10px 5px;
+}
+
+#customer .box{
+    display: none;
+}
+#customer .box.active{
+    display: inline-block;
+    background-color: #f9c06a29;
+    border-radius: 10px;
+    position: relative;
+    left: 50%;
+    width: 150%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    box-shadow: 0 0 18px rgba(0, 0, 0, .3);
+}
+
+#customer .row{
+    margin-top: -50px;
+}
+@media(max-width:1024px){
+    #customer .container{
+    margin-top: 200px;
+}
+}
+#customer .heading{
+    margin-top: 100px ;
+    margin-bottom: 0px;
+}
+#customer img.m{
+    margin-left: -150px;
+    margin-top: -250px;
+}
+
+#next{
+transform: translate(2600%);
+}
+#prev{
+    transform: translate(300%,-740%);
+}
+#script h2{
+    color: var(--main);
+}
+#script form{
+    border-radius: 10px;
+    border: 1px solid var(--main);
+}
+#script form .btn{
+    background-color: var(--main);
+    width: 25%;
+    border-radius: none;
+}
+#script{
+    position: relative;
+}
+#script .img-1  {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+#script .img-2 {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    transform: rotateY(180deg);
+}
+footer{
+    position: relative;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    color: #fff;
+    margin-top: 0;
+    
+    background:url(./img/fotter_image.svg) center center/cover no-repeat fixed;
+}
+footer::before{
+    background-color: #1d1001;
+}
+footer * {
+    color: #fff;
+}
+footer i:hover{
+    transform: translateY(-10px);
+    color: var(--heading-color);
+    transition: var(--trans);
+    
+}
+#home,#customer,#about,footer,#menu,#amazing,#small{
+    overflow: hidden;
+    width: 100%;
+}
+#amazing .row {
+    transform: tra;
+}
